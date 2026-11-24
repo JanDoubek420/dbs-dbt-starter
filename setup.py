@@ -145,7 +145,7 @@ def main():
             print("  CHYBA: Login nesmí být prázdný.")
             continue
 
-        ch_pass = getpass.getpass("  Zadejte své ClickHouse heslo (při psaní skryté): ")
+        ch_pass = input("  Zadejte své ClickHouse heslo (při psaní skryté): ")
         try:
             ver = ch_query(ch_user, ch_pass, "SELECT version()", method="GET")
             print(f"  OK: Přihlášení úspěšné (ClickHouse {ver})")

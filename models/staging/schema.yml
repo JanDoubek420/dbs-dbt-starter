@@ -8,3 +8,7 @@ models:
         tests:
           - unique
           - not_null
+  - name: nyc_yellow_taxi
+    description: "Tak nad tím jsem opravdu nepřemýšlel"
+    columns:
+      - name: idk
