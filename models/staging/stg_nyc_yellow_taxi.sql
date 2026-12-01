@@ -50,5 +50,3 @@ SELECT
     AND trip_distance > 0                            -- vyřazení jízd s 0 ujetými mílemi
     AND fare_amount > 0                              -- ochrana základní sazby
     AND tpep_dropoff_datetime > tpep_pickup_datetime -- vyřazení záporné doby trvání
-
-FROM source_data
