@@ -31,9 +31,10 @@ SELECT
     CASE payment_type
         WHEN 1 THEN 'Karta'
         WHEN 2 THEN 'Hotovost'
-        WHEN 3 THEN
-        WHEN 4 THEN
+        WHEN 3 THEN 'Bez poplatku'
+        WHEN 4 THEN 'Spor'
+        ELSE 'Jiné'
     END
 
-    
+
 FROM source_data
