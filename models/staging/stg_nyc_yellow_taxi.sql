@@ -30,7 +30,7 @@ SELECT
         WHEN 3 THEN 'Bez poplatku'
         WHEN 4 THEN 'Spor'
         ELSE 'Jiné'
-    END
+    END AS platebni_metoda_nazev,
 
     fare_amount                                    AS sazba_usd,
     tip_amount                                     AS dysko_usd,
