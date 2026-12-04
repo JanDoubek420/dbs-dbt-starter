@@ -8,7 +8,10 @@ models:
         tests:
           - unique
           - not_null
-  - name: nyc_yellow_taxi
-    description: "Tak nad tím jsem opravdu nepřemýšlel"
+  - name: stg_nyc_yellow_taxi
+    description: "stg_nyc_yellow_taxi"
     columns:
-      - name: idk
+      - name: VendorID
+    tests:
+      - unique
+      - unique
