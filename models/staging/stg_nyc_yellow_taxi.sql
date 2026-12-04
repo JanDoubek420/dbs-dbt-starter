@@ -1,9 +1,5 @@
 {{ config(materialized='view') }}
 
--- ==============================================================================
--- STAGING MODEL: stg_nyc_yellow_taxi
--- Vrstva: Staging (Číselník zón)
--- ==============================================================================
 
 WITH source_data AS (
     SELECT * FROM {{ source('raw', 'nyc_yellow_taxi') }}
