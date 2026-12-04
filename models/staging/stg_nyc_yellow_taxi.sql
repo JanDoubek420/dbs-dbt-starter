@@ -19,7 +19,7 @@ SELECT
     PULocationID                        AS pickup_location_id,
     DOLocationID                        AS dropoff_location_id,
     
-    coalesce(passanger_count, 1)        AS pocet_pasazeru,
+    coalesce(passenger_count, 1)        AS pocet_pasazeru,
 
     trip_distance                       AS vzdalenost_mil,
     payment_type                         AS platebni_metoda_kod,
