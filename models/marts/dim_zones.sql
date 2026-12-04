@@ -7,6 +7,6 @@
 SELECT
     location_id,
     borough,
-    zone,
+    zone_name,
     service_zone
 FROM {{ ref('stg_taxi_zones') }}
