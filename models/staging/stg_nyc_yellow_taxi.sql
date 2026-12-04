@@ -31,7 +31,7 @@ SELECT
         WHEN 4 THEN 'Spor'
         ELSE 'Jiné'
     END
-        -- 7. Finanční sloupce + znovupoužitelné makro s ochranou proti dělení nulou
+
     fare_amount                                    AS sazba_usd,
     tip_amount                                     AS dysko_usd,
     {{ safe_divide('tip_amount * 100', 'fare_amount') }} AS dysko_procent,
@@ -39,10 +39,10 @@ SELECT
  
     FROM source_data
     
-    -- 8. Jediné místo pravdy pro datovou čistotu (odfiltruje pasti z auditu)
-    WHERE PULocationID > 0                             -- vyřazení neznámé zóny 0
-    AND DOLocationID > 0                             -- vyřazení neznámé výstupní zóny 0
-    AND total_amount > 0                             -- vyřazení storen (-20 USD) a nul
-    AND trip_distance > 0                            -- vyřazení jízd s 0 ujetými mílemi
-    AND fare_amount > 0                              -- ochrana základní sazby
-    AND tpep_dropoff_datetime > tpep_pickup_datetime -- vyřazení záporné doby trvání
+
+    WHERE PULocationID > 0                             
+    AND DOLocationID > 0                            
+    AND total_amount > 0                            
+    AND trip_distance > 0                            
+    AND fare_amount > 0                              
+    AND tpep_dropoff_datetime > tpep_pickup_datetime 
